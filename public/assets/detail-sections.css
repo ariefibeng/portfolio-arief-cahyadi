@@ -35,3 +35,6 @@
 .project-card p{color:#5b6978;margin-top:8px}
 @media(max-width:900px){.detail-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.detail-grid,.steps,.project-grid{grid-template-columns:1fr}.detail-card{padding:21px}.timeline{padding-left:22px}.timeline-item:before{left:-30px}}
+
+.project-card img.project-img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;object-position:center top;border-radius:10px;margin:0 0 14px;border:1px solid rgba(201,169,106,.45)}
+.project-card img.project-img-logo{max-height:240px;object-fit:contain;background:#101820;padding:10px}
