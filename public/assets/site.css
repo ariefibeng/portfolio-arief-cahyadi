@@ -15,6 +15,7 @@ a{color:inherit}
 .lang{border:1px solid var(--gold);padding:6px 11px;color:var(--gold)!important}
 .hero{background:linear-gradient(145deg,var(--navy),var(--navy-deep));color:#fff;padding:92px 0 96px}
 .eyebrow{margin:0;color:var(--gold);font-size:.76rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}
+.section:not(.dark) .eyebrow{color:#7d6228}
 .hero h1{max-width:900px;margin:16px 0;font-size:clamp(2.55rem,6.4vw,5rem);line-height:1.05;letter-spacing:-.035em}
 .lead{max-width:760px;color:#d4dee7;font-size:1.12rem}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
@@ -41,7 +42,7 @@ a{color:inherit}
 .proof div{padding:20px;border-left:2px solid var(--gold);background:rgba(201,169,106,.09)}
 .proof strong{display:block;color:var(--navy);font-size:1.35rem}
 .proof span{font-size:.9rem;color:var(--muted)}
-.project-link{display:inline-block;margin-top:10px;color:var(--gold);font-weight:800;text-decoration:none}
+.project-link{display:inline-block;margin-top:10px;color:#7d6228;font-weight:800;text-decoration:none}
 .dark .project-link{color:var(--gold)}
 .steps{counter-reset:step}
 .step{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
